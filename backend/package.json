@@ -1,0 +1,16 @@
+{
+  "name": "proyectokrys",
+  "version": "1.0.0",
+  "description": "proyecto de practica",
+  "license": "ISC",
+  "author": "krystellg",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express-session": "^1.19.0"
+  }
+}
